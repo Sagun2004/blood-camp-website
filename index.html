@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Blood Donation Camp</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <div class="top-header">
+      <img id="logo" src="itm.jpg" alt="itm logo" height="150px" width="350px">
+      <h2>"Donate Blood🩸,Save Lives -Every Drop Counts"</h2>
+    </div>
+    <nav class="navbar">
+      <h1>Blood Donation Camp of (ITM)</h1>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#eligibility">Eligibility</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1><strong>"Ready to save lives?</strong></h1>
+      <p>"Join ITM Dehradun Mission blood donation camp and make a difference today!"</p>
+      <a href="#register" class="btn">Register Now</a>
+     <a href="#eligibility" class="btn">Check Eligibility</a>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="sub">
+    <h2>About the Camp</h2>
+    <p>
+      Our annual blood donation camp aims to encourage students to contribute towards saving lives.
+      Partnered with local hospitals and Red Cross, the camp provides a safe and hygienic environment for donors.
+    </p>
+    <div class="details">
+      <div class="box">
+        <h3>Date</h3>
+        <p>6th November 2025</p>
+      </div>
+      <div class="box">
+        <h3>Venue</h3>
+        <p>ITM Dehradun Campus , Auditorium</p>
+      </div>
+      <div class="box">
+        <h3>Time</h3>
+        <p>9:00 AM - 3:00 PM</p>
+      </div>
+    </div>
+  </section>
+
+      
+         <section id="eligibility" class="eligbile">
+        <div class="container">
+            <h2>Eligibility Criteria</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>✅ You Can Donate If:</h3>
+                    <ul>
+                        <li>Age between 18-65 years</li>
+                        <li>Weight above 50 kg</li>
+                        <li>Hemoglobin level above 12.5 g/dL</li>
+                        <li>In good health condition</li>
+                        <li>Normal body temperature</li>
+                        <li>Blood pressure within normal range</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>❌ You Cannot Donate If:</h3>
+                    <ul>
+                        <li>Had cold/fever in last 2 weeks</li>
+                        <li>Pregnant or breastfeeding</li>
+                        <li>Recent surgery (within 6 months)</li>
+                        <li>Chronic health conditions</li>
+                        <li>Recent tattoo (within 6 months)</li>
+                        <li>Currently on antibiotics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <section id="dashboard">
+    <div class="dashboard-container">
+      <h2>Admin Dashboard</h2>
+      <div class="stats">
+        <div class="stat-card">
+          <h3>Total Donors</h3>
+          <p id="donorsCount">0</p>
+        </div>
+        <div class="stat-card">
+          <h3>Blood Requests</h3>
+          <p id="requestsCount">0</p>
+        </div>
+        <div class="stat-card">
+          <h3>Completed Donations</h3>
+          <p id="completedCount">0</p>
+        </div>
+        <div class="stat-card">
+          <h3>Pending Approvals</h3>
+          <p id="pendingCount">0</p>
+        </div>
+      </div>
+
+     
+
+  <!-- Registration Section -->
+  <section id="register" class="reg">
+    <h2>Register Now</h2>
+    <form id="registrationForm">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="text" id="college" placeholder="College Name" required />
+      <input type="number" id="age" placeholder="Age" min="18" required />
+      <select id="bloodGroup" required>
+        <option value="">Select Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>O+</option>
+        <option>O-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+      </select>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="con">
+    <h2>Contact Us</h2>
+    <p>Have a questions? Reach out to us:</p>
+    <ul>
+      <li>Email: <a href="mailto:bloodcampitm@gmail.com">bloodcampitm@gmail.com</a></li>
+      <li>Phone: +91 89******87</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p> <h3> ©2025 Institute of Technology And Management Blood Donation Camp. All Rights Reserved.</h3>
+      Together, we can make a difference 🩸
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
